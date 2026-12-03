@@ -263,10 +263,10 @@ export default function Marketplace() {
                   <div className="grid sm:grid-cols-[0.95fr_1.05fr]">
                     <div className="bg-gray-100">
                       <picture>
-                        <source srcSet="/SWB_BOX.webp" type="image/webp" />
+                        <source srcSet="/1.webp" type="image/webp" />
                         <img
-                          src="/SWB_BOX.jpeg"
-                          alt="Caixa SWB com 30 unidades"
+                          src="/1.png"
+                          alt="Dispositivo SWB"
                           loading="lazy"
                           className="h-full min-h-64 w-full object-cover"
                         />
@@ -274,16 +274,16 @@ export default function Marketplace() {
                     </div>
                     <div className="p-6 flex flex-col justify-center">
                       <Badge className="mb-4 w-fit bg-[#E9F6F1] text-[#006B4F] border-[#00A878]/20">
-                        Caixa com 30 unidades
+                        Caixa com 20 unidades
                       </Badge>
                       <p className="text-sm font-semibold uppercase tracking-wide text-gray-500">
                         Valor da caixa
                       </p>
                       <div className="mt-2 flex items-end gap-2">
-                        <span className="text-4xl font-bold text-gray-950">R$ 419,00</span>
+                        <span className="text-4xl font-bold text-gray-950">R$ 298,00</span>
                       </div>
                       <p className="mt-4 text-sm leading-6 text-gray-700">
-                        Embalagem fechada com 30 dispositivos SWB para uso profissional.
+                        Embalagem fechada com 20 dispositivos SWB para uso profissional.
                       </p>
                     </div>
                   </div>

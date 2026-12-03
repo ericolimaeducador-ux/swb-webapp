@@ -208,7 +208,7 @@ export default function Benefits() {
         <div className="container mx-auto px-6 lg:px-12">
           <div className="grid md:grid-cols-4 gap-8 text-center">
             {[
-              { value: '30', label: 'unidades por caixa' },
+              { value: '20', label: 'unidades por caixa' },
               { value: '≤ 6 h', label: 'troca, ou a cada evacuação ou diurese' },
               { value: '1', label: 'uso único' },
               { value: 'Classe I', label: 'dispositivo médico' }

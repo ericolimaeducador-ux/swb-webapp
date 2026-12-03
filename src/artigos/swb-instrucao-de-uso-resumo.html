@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SWB — Resumo da instrução de uso — SWB Evidence Hub</title>
+<style>
+  :root{
+    --bg:#f4f6f8;
+    --surface:#ffffff;
+    --ink:#1a2b3c;
+    --ink-soft:#42566a;
+    --ink-faint:#6b7d8f;
+    --brand:#0e5a8a;
+    --brand-dark:#0a4368;
+    --brand-soft:#e8f1f7;
+    --accent:#12a19a;
+    --line:#e2e8ee;
+    --line-soft:#eef2f6;
+    --callout-bg:#eef6fb;
+    --callout-border:#0e5a8a;
+    --amber-bg:#fff6e4;
+    --amber-border:#f0d38b;
+    --amber-ink:#8a5a00;
+    --shadow:0 1px 3px rgba(16,40,60,.06),0 8px 28px rgba(16,40,60,.05);
+    --radius:14px;
+    --maxw:820px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    font-size:17px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  .topbar{
+    background:var(--brand-dark);
+    color:#fff;
+    padding:13px 24px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    font-size:14px;
+    position:sticky;
+    top:0;
+    z-index:50;
+  }
+  .topbar .hub{font-weight:600;letter-spacing:.3px;display:flex;align-items:center;gap:9px;}
+  .topbar .hub::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--accent);display:inline-block;}
+  .topbar a{color:#cfe3f0;text-decoration:none;transition:color .2s;}
+  .topbar a:hover{color:#fff;}
+
+  .hero{
+    background:linear-gradient(160deg,#0e5a8a 0%,#0a4368 100%);
+    color:#fff;
+    padding:34px 24px 60px;
+  }
+  .hero-inner{max-width:var(--maxw);margin:0 auto;}
+  .logo-row{margin-bottom:22px;}
+  .logo-row img{height:40px;width:auto;display:block;}
+  .crumbs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px;}
+  .crumbs span{
+    background:rgba(255,255,255,.13);
+    border:1px solid rgba(255,255,255,.2);
+    padding:5px 13px;border-radius:30px;
+    font-size:12.5px;font-weight:500;letter-spacing:.2px;
+  }
+  .hero h1{font-size:30px;line-height:1.28;margin:0 0 20px;font-weight:700;letter-spacing:-.3px;}
+  .hero .lede{font-size:17px;line-height:1.7;color:#d8e8f3;margin:0 0 30px;font-weight:400;}
+  .hero .meta{
+    display:flex;flex-wrap:wrap;gap:22px;font-size:14px;color:#bcd6e8;
+    padding-top:22px;border-top:1px solid rgba(255,255,255,.18);
+  }
+  .hero .meta span{display:flex;align-items:center;gap:7px;}
+
+  .wrap{max-width:var(--maxw);margin:-34px auto 0;padding:0 24px 80px;}
+  .card{
+    background:var(--surface);
+    border-radius:var(--radius);
+    box-shadow:var(--shadow);
+    padding:48px 52px;
+    border:1px solid var(--line);
+  }
+
+  .abstract{
+    background:var(--brand-soft);
+    border-radius:10px;
+    padding:24px 26px;
+    margin:0 0 38px;
+    border:1px solid #d4e6f1;
+  }
+  .abstract h3{margin:0 0 10px;font-size:13px;text-transform:uppercase;letter-spacing:1px;color:var(--brand);font-weight:700;}
+  .abstract p{margin:0 0 12px;font-size:15.5px;line-height:1.68;color:var(--ink-soft);}
+  .abstract p:last-child{margin-bottom:0;}
+  .abstract .kw{font-size:14px;color:var(--ink-faint);margin-top:14px;}
+  .abstract .lbl{font-weight:700;color:var(--brand-dark);}
+
+  .editorial-note{
+    background:var(--amber-bg);border:1px solid var(--amber-border);border-radius:10px;
+    padding:16px 20px;margin:0 0 32px;font-size:14.5px;color:var(--amber-ink);
+  }
+  .editorial-note strong{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px;}
+
+  h2{
+    font-size:23px;font-weight:700;color:var(--ink);
+    margin:44px 0 8px;padding-top:26px;line-height:1.3;letter-spacing:-.2px;
+    border-top:1px solid var(--line-soft);
+  }
+  h2:first-of-type{border-top:none;padding-top:0;margin-top:8px;}
+  h2 .num{color:var(--brand);font-weight:700;margin-right:10px;}
+  h3{font-size:18px;font-weight:650;color:var(--brand-dark);margin:28px 0 6px;line-height:1.4;}
+  p{margin:0 0 18px;color:var(--ink-soft);}
+
+  .callout{
+    background:var(--callout-bg);
+    border-left:4px solid var(--callout-border);
+    border-radius:0 10px 10px 0;
+    padding:20px 24px;
+    margin:26px 0;
+  }
+  .callout .tag{font-size:12px;text-transform:uppercase;letter-spacing:1px;color:var(--brand);font-weight:700;margin-bottom:7px;}
+  .callout p{margin:0;color:var(--ink);font-size:15.5px;}
+
+  .decl{background:#f7fafc;border:1px solid var(--line);border-radius:10px;padding:22px 26px;margin:30px 0;}
+  .decl p{font-size:14.5px;margin:0 0 12px;}
+  .decl p:last-child{margin-bottom:0;}
+  .decl .lbl{font-weight:700;color:var(--brand-dark);}
+
+  .refs{counter-reset:ref;margin-top:6px;}
+  .refs .r{
+    font-size:14px;line-height:1.6;color:var(--ink-faint);
+    padding:9px 0 9px 34px;position:relative;border-top:1px solid var(--line-soft);
+  }
+  .refs .r:first-child{border-top:none;}
+  .refs .r::before{
+    counter-increment:ref;content:counter(ref);
+    position:absolute;left:0;top:9px;
+    background:var(--brand-soft);color:var(--brand);
+    width:24px;height:24px;border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    font-size:12px;font-weight:700;
+  }
+
+  .cta{
+    background:linear-gradient(160deg,#0e5a8a 0%,#0a4368 100%);
+    border-radius:var(--radius);color:#fff;
+    padding:38px 40px;margin:44px 0 0;text-align:center;
+  }
+  .cta h3{color:#fff;font-size:21px;margin:0 0 8px;}
+  .cta p{color:#cfe3f0;font-size:15px;margin:0 0 22px;}
+  .cta .btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;}
+  .cta a{text-decoration:none;font-weight:600;font-size:14.5px;padding:11px 24px;border-radius:30px;transition:all .2s;}
+  .cta a.primary{background:#fff;color:var(--brand-dark);}
+  .cta a.primary:hover{background:#e8f1f7;}
+  .cta a.ghost{border:1px solid rgba(255,255,255,.4);color:#fff;}
+  .cta a.ghost:hover{background:rgba(255,255,255,.12);}
+
+  footer{text-align:center;padding:34px 24px;color:var(--ink-faint);font-size:13px;}
+
+  @media(max-width:680px){
+    body{font-size:16px;}
+    .hero{padding:26px 20px 48px;}
+    .hero h1{font-size:24px;}
+    .card{padding:32px 24px;}
+    h2{font-size:20px;}
+    .wrap{padding:0 14px 60px;}
+    .abstract,.callout,.decl,.editorial-note{padding:18px 18px;}
+    .cta{padding:30px 24px;}
+  }
+</style>
+<style>
+  .tbl{width:100%;border-collapse:collapse;font-size:15px;margin:10px 0;}
+  .tbl td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top;}
+  .tbl td:first-child{color:var(--ink-soft);width:38%;}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <span class="hub">SWB Evidence Hub</span>
+  <a href="https://swbbrasil.com.br/#/Home">← Voltar ao menu principal</a>
+</div>
+<div class="hero">
+  <div class="hero-inner">
+    <div class="logo-row"><img src="/swblogocontrastado.png" alt="SWB Sacral Protection"></div>
+    <div class="crumbs">
+      <span class="badge">Instrução de uso</span>
+      <span class="badge">ANVISA 80220130014</span>
+      <span class="badge">Português</span>
+    </div>
+    <h1>SWB — Resumo da instrução de uso</h1>
+    <p class="lede article-summary">Resumo da instrução de uso notificada à ANVISA (Rev. 00, 11/02/2025): o que é, especificações, contraindicações, como usar, troca e descarte, com as orientações adicionais do fabricante em seção separada.</p>
+    <div class="meta">
+      <span>📄 Dispositivo Protetor Descartável para Barreira Sacral Adulto</span>
+      <span>🏷️ Classe I</span>
+    </div>
+  </div>
+</div>
+<div class="wrap">
+<div class="card">
+  <div class="editorial-note">
+    <strong>Nota</strong>
+    Em caso de dúvida, prevalece o texto da instrução de uso que acompanha o produto. Produto para uso profissional.
+  </div>
+
+  <h2><span class="num">1</span>O que é</h2>
+  <p>Dispositivo descartável para bloquear o fluxo de fezes para a região sacral de pacientes adultos, incontinentes, acamados e dependentes de fralda. Finalidade: prevenir a contaminação de curativos sobre lesões sacrais. Formato anatômico (fenda interglútea e cóccix). Uso adulto, unissex, tamanho único. Acessório à fralda.</p>
+
+  <h2><span class="num">2</span>Especificações</h2>
+  <table class="tbl">
+    <tr><td>Material</td><td>Espuma de poliuretano, cinza escuro</td></tr>
+    <tr><td>Dimensões</td><td>130 × 80 × 45 mm</td></tr>
+    <tr><td>Capacidade de absorção</td><td>16 a 22 ml</td></tr>
+    <tr><td>Uso</td><td>Único</td></tr>
+    <tr><td>Validade</td><td>2 anos após a fabricação</td></tr>
+    <tr><td>Armazenamento</td><td>No invólucro original, em local seco e arejado, até 38 °C</td></tr>
+  </table>
+
+  <h2><span class="num">3</span>Contraindicações</h2>
+  <ul>
+    <li>Alergia a poliuretano.</li>
+    <li>Lesões sacrais extensas que cheguem à região anal.</li>
+  </ul>
+
+  <h2><span class="num">4</span>Como usar</h2>
+  <ol>
+    <li>Encaixe o SWB na fossa interglútea, com a primeira saliência junto ao ânus, sem cobrir a abertura anal.</li>
+    <li>Ajuste a depressão central sobre o cóccix.</li>
+    <li>Feche a fralda por cima.</li>
+    <li>Troque a cada 6 horas, junto com a troca de fraldas. Uso único.</li>
+    <li>Após exposição a excretas, descarte conforme as normas locais de resíduos de serviços de saúde.</li>
+  </ol>
+
+  <div class="callout">
+    <div class="tag">Orientações adicionais do fabricante</div>
+    <p><strong>Consistência das fezes:</strong> indicado para fezes dos tipos 1 a 6 da Escala de Bristol. Não indicado para fezes líquidas (Bristol 7) ou diarreia (3 ou mais evacuações amolecidas em 24 horas), por não haver comprovação de desempenho.</p>
+    <p><strong>Troca:</strong> além do intervalo máximo de 6 horas, troque sempre que houver evacuação ou diurese.</p>
+    <p><strong>Reposicionamento:</strong> se a peça sair do lugar e não estiver contaminada, reposicione ou troque.</p>
+    <p><strong>Preparação:</strong> com o paciente em decúbito lateral, faça a higiene da região e avalie a pele conforme a rotina do serviço.</p>
+    <p><strong>Tecnovigilância:</strong> em caso de evento adverso, interrompa o uso e comunique a farmácia e o fabricante. Se houver dúvida sobre a pele, comunique o enfermeiro.</p>
+    <p>Estas orientações não constam da Rev. 00 da instrução de uso.</p>
+  </div>
+
+  <h2><span class="num">5</span>O que o SWB não faz</h2>
+  <p>O SWB é uma barreira contra a contaminação por fezes. Não trata nem previne lesão por pressão, dermatite ou infecção, e não substitui o curativo nem os cuidados com a pele. Não há estudo clínico publicado sobre o SWB.</p>
+
+  <h2><span class="num">6</span>Fabricante</h2>
+  <table class="tbl">
+    <tr><td>Fabricante</td><td>Intertech Indústria de Produtos Médicos Hospitalares Ltda EPP · CNPJ 01.315.236/0001-80 · São Paulo/SP</td></tr>
+    <tr><td>Responsável técnica</td><td>Kelly Cristina Verdelho · CRBM 12.194/SP</td></tr>
+  </table>
+
+  <div class="cta">
+    <h3>SWB Sacral Protection</h3>
+    <p>SWB® é marca registrada. Produto protegido por patente e desenho industrial. É vedada a reprodução do produto, no todo ou em parte, sem autorização.</p>
+    <div class="btns">
+      <a class="primary" href="https://swbbrasil.com.br/#/Marketplace">Conheça o produto</a>
+      <a class="ghost" href="https://swbbrasil.com.br/#/BaseCientifica">Voltar à Base Científica</a>
+    </div>
+  </div>
+</div>
+</div>
+<footer>SWB Evidence Hub — © 2026 SWB Brasil — www.swbbrasil.com.br</footer>
+</body>
+</html>
