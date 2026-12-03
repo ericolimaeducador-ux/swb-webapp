@@ -116,7 +116,7 @@ export default function ProblemSection() {
             </div>
           </div>
           <p className="mt-6 text-xs leading-relaxed text-gray-400">
-            ¹ SIH/SUS-DATASUS, estado de São Paulo, 2025 (CID-10 L89 registrado como adquirido na internação). ² Estimativa, não contagem: dias de internação do SIH × incidência de meta-análise (Li et al., 2020) × proporção sacral × proporção com incontinência fecal ou dupla (Koloms et al., 2022). Método e limites na nota técnica da Base Científica. ³ Prefeitura de São Paulo, SMS: Atas de Registro de Preço nº 925/2025-SMS.G (R$ 315,00) e nº 221/2026-SMS.G (R$ 499,00).
+            ¹ SIH/SUS-DATASUS, estado de São Paulo, 2025 (CID-10 L89 registrado como adquirido na internação). ² Estimativa, não contagem: dias de internação do SIH × incidência de meta-análise (Li et al., 2020) × proporção sacral × proporção com incontinência fecal ou dupla (Koloms et al., 2022). ³ Prefeitura de São Paulo, SMS: Atas de Registro de Preço nº 925/2025-SMS.G (R$ 315,00) e nº 221/2026-SMS.G (R$ 499,00).
           </p>
         </motion.div>
       </div>
