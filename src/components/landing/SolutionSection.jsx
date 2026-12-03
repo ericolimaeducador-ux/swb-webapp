@@ -81,11 +81,31 @@ export default function SolutionSection() {
           >
             <div className="absolute inset-0 bg-gradient-to-br from-[#0066B3]/20 to-[#00A878]/20 rounded-3xl blur-2xl" />
             <div className="relative bg-white rounded-3xl shadow-xl border border-gray-100 overflow-hidden">
-              <img 
-                src="https://qtrypzzcjebvfcihiynt.supabase.co/storage/v1/object/public/base44-prod/public/6990ca27ebb6e2fb5d662b83/566b629ec_SWB_landing_hero_1920x1080_FINAL_v6.png" 
-                alt="Como usar o SWB - Passo a passo de aplicação"
-                className="w-full h-auto"
-              />
+              <picture>
+                <source srcSet="/2.webp" type="image/webp" />
+                <img
+                  src="/2.png"
+                  alt="SWB encaixado na fenda interglútea de um manequim de simulação"
+                  loading="lazy"
+                  className="w-full h-auto"
+                />
+              </picture>
+              <div className="p-6">
+                <p className="text-xs text-gray-500 mb-4">Demonstração em manequim de simulação.</p>
+                <div className="flex flex-wrap gap-2 mb-5">
+                  {['ANVISA 80220130014', 'Classe I', 'Uso único', 'Troca em até 6 h', 'Bristol 1 a 6'].map((tag) => (
+                    <span key={tag} className="rounded-full bg-[#0066B3]/10 px-3 py-1 text-xs font-semibold text-[#004080]">{tag}</span>
+                  ))}
+                </div>
+                <a
+                  href="/arquivos/SWB_Instrucoes_de_uso.html"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center rounded-xl bg-[#0066B3] px-5 py-3 text-sm font-semibold text-white hover:bg-[#004080] transition-colors"
+                >
+                  Ver resumo da instrução de uso
+                </a>
+              </div>
             </div>
           </motion.div>
         </div>
