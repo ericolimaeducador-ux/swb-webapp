@@ -19,29 +19,28 @@ import {
 import ContactForm from '../components/shared/ContactForm';
 
 const specifications = [
-{ label: 'Material', value: 'Espuma de poliuretano de alta qualidade' },
-{ label: 'Formato', value: 'Anatômico para região sacral' },
-{ label: 'Dimensões', value: '18cm x 20cm (padrão adulto)' },
-{ label: 'Espessura', value: '5mm de proteção' },
-{ label: 'Cor', value: 'Cinza grafite' },
+{ label: 'Material', value: 'Espuma de poliuretano' },
+{ label: 'Formato', value: 'Anatômico (fenda interglútea e cóccix)' },
+{ label: 'Dimensões', value: '130 × 80 × 45 mm · tamanho único, adulto' },
+{ label: 'Cor', value: 'Cinza escuro' },
 { label: 'Embalagem', value: 'Individual, não estéril' },
 { label: 'Validade', value: '2 anos após a fabricação' }];
 
 const contraindications = [
 'Em fezes líquidas (Bristol 7) e/ou 3 episódios de fezes semilíquidas (Bristol 6) em 24 horas',
-'Sobre lesões',
+'Em lesões sacrais extensas que cheguem à região anal',
 'Em pacientes com alergia comprovada ao poliuretano',
 'Em pacientes agitados, pelo risco de mau posicionamento do produto na fralda',
 'Se a embalagem estiver violada ou danificada'];
 
 
 const features = [
-'Barreira física contra contaminação fecal',
-'Fácil aplicação e remoção',
-'Não interfere em curativos existentes',
-'Confortável para uso prolongado',
-'Permeável ao vapor',
-'Descartável após uso'];
+'Barreira física projetada para bloquear o fluxo de fezes até a região sacral',
+'Acessório à fralda: sem adesivo, sem balão, sem inserção retal',
+'Formato anatômico: fenda interglútea e cóccix',
+'Troca com a fralda, no máximo a cada 6 horas',
+'Uso único, descartável',
+'Indicado para fezes dos tipos 1 a 6 da Escala de Bristol'];
 
 const productImages = [
   { src: '/1.png', webp: '/1.webp', alt: 'SWB - Produto imagem 1' },
@@ -77,10 +76,10 @@ export default function Marketplace() {
     <div className="min-h-screen bg-gray-50">
       <Helmet>
         <title>Produto SWB — Sistema de Proteção Sacral | SWB Brasil</title>
-        <meta name="description" content="Conheça o dispositivo SWB, barreira para proteção da região sacral. Notificação ANVISA nº 80220130014, Dispositivo Médico Classe I. Solicite uma proposta." />
+        <meta name="description" content="Conheça o dispositivo SWB, barreira projetada para bloquear o fluxo de fezes até a região sacral. Notificação ANVISA nº 80220130014, Dispositivo Médico Classe I. Solicite uma proposta." />
         <meta property="og:type" content="website" />
         <meta property="og:title" content="Produto SWB — Sistema de Proteção Sacral | SWB Brasil" />
-        <meta property="og:description" content="Conheça o dispositivo SWB, barreira para proteção da região sacral. Notificação ANVISA nº 80220130014, Dispositivo Médico Classe I. Solicite uma proposta." />
+        <meta property="og:description" content="Conheça o dispositivo SWB, barreira projetada para bloquear o fluxo de fezes até a região sacral. Notificação ANVISA nº 80220130014, Dispositivo Médico Classe I. Solicite uma proposta." />
         <meta property="og:image" content="https://swbbrasil.com.br/og-image.png" />
       </Helmet>
       {/* Hero */}
@@ -103,7 +102,7 @@ export default function Marketplace() {
               SWB - Sistema de Proteção Sacral
             </h1>
             <p className="text-xl text-white/80 max-w-2xl mx-auto">
-              Tecnologia inovadora para proteção da região sacral em pacientes incontinentes
+              Dispositivo descartável para bloquear o fluxo de fezes até a região sacral
             </p>
           </motion.div>
         </div>
@@ -212,11 +211,10 @@ export default function Marketplace() {
                 <div className="bg-white rounded-2xl shadow-lg p-6">
                   <h2 className="text-2xl font-bold text-gray-900 mb-4">Descrição do Produto</h2>
                   <p className="text-gray-700 leading-relaxed mb-6">
-                    O SWB (Sistema de Proteção para Região Sacral) é um dispositivo médico 
-                    desenvolvido para criar uma barreira física protetora na região sacral de 
-                    pacientes incontinentes. Fabricado em espuma de poliuretano de alta qualidade, 
-                    o SWB minimiza o contato direto de fezes com curativos e área sacral, contribuindo 
-                    para rotinas de higiene, troca de fraldas e otimização do cuidado.
+                    O SWB (Dispositivo Protetor Descartável para Barreira Sacral Adulto) é um dispositivo médico
+                    Classe I, de espuma de poliuretano e formato anatômico, projetado para bloquear o fluxo de fezes
+                    até a região sacral de pacientes adultos incontinentes, acamados e dependentes de fralda.
+                    É usado como acessório à fralda. O SWB não trata nem previne lesão por pressão, dermatite ou infecção.
                   </p>
 
                   <div className="flex items-center gap-3 p-4 bg-amber-50 rounded-xl border border-amber-100">
@@ -234,8 +232,9 @@ export default function Marketplace() {
                     Indicação
                   </h3>
                   <p className="text-gray-700 leading-relaxed mb-6">
-                    Barreira física de espuma anatômica para a fenda interglútea de pacientes acamados
-                    com incontinência fecal. Protege a região sacral contra a contaminação por fezes.
+                    Dispositivo descartável para bloquear o fluxo de fezes para a região sacral de pacientes adultos,
+                    incontinentes, acamados e dependentes de fralda, com o objetivo de prevenir a contaminação de curativos
+                    sobre lesões sacrais. Indicado para fezes dos tipos 1 a 6 da Escala de Bristol (orientação do fabricante).
                   </p>
 
                   <div className="rounded-xl border-2 border-[#20CCD4] bg-[#20CCD4]/10 p-5">
@@ -254,7 +253,7 @@ export default function Marketplace() {
                     </ul>
                     <div className="flex items-center gap-2 rounded-lg bg-[#282060] px-4 py-3 text-white font-semibold">
                       <RefreshCw className="w-4 h-4 flex-shrink-0" />
-                      Trocar a cada evacuação. Produto de uso único: não reutilizar nem reprocessar.
+                      Trocar junto com a fralda, no máximo a cada 6 horas, e sempre que houver evacuação ou diurese. Se a peça sair do lugar e não estiver contaminada, reposicione ou troque. Produto de uso único: não reutilizar nem reprocessar. Em caso de evento adverso, interrompa o uso e comunique a farmácia e o fabricante.
                     </div>
                   </div>
                 </div>
@@ -329,7 +328,7 @@ export default function Marketplace() {
                       <span className="font-medium text-gray-900 text-right">
                         Intertech Indústria de Produtos Médicos Hospitalares Ltda EPP<br />
                         CNPJ 01.315.236/0001-80<br />
-                        Rua Camacam, 233 – Vila Anastácio, São Paulo/SP · CEP 05095-000
+                        São Paulo/SP
                       </span>
                     </div>
                     <div className="flex justify-between items-center gap-4 py-3 border-b border-gray-100">
@@ -338,7 +337,7 @@ export default function Marketplace() {
                     </div>
                     <div className="flex justify-between items-center gap-4 py-3 border-b border-gray-100">
                       <span className="text-gray-700">Armazenamento</span>
-                      <span className="font-medium text-gray-900 text-right">Local seco e arejado, ao abrigo da luz solar</span>
+                      <span className="font-medium text-gray-900 text-right">Na embalagem original, em local seco e arejado, até 38 °C</span>
                     </div>
                     <div className="flex justify-between items-center py-3">
                       <span className="text-gray-700">Fabricação</span>

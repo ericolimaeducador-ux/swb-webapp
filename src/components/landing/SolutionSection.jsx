@@ -5,18 +5,18 @@ import { Shield, Layers, Clock, Heart, CheckCircle } from 'lucide-react';
 const features = [
   {
     icon: Shield,
-    title: "Barreira Física Protetora",
-    description: "Cria uma camada de proteção que minimiza o contato direto de fezes com curativos e pele."
+    title: "Barreira Física",
+    description: "Peça de espuma de poliuretano projetada para bloquear o fluxo de fezes até a região sacral."
   },
   {
     icon: Layers,
-    title: "Preservação do Microambiente",
-    description: "Contribui para manter condições favoráveis na região sacral, apoiando a integridade cutânea."
+    title: "Formato Anatômico",
+    description: "Encaixa na fenda interglútea, com a primeira saliência junto ao ânus, sem cobrir a abertura, e a depressão central sobre o cóccix."
   },
   {
     icon: Clock,
-    title: "Barreira Antecipada",
-    description: "É posicionado antes dos episódios de contaminação para reduzir o contato fecal com a área protegida."
+    title: "Posicionado Antes",
+    description: "Colocado na troca de fralda, antes da próxima evacuação, e mantido pela fralda fechada por cima. Sem adesivo."
   },
   {
     icon: Heart,
@@ -42,12 +42,12 @@ export default function SolutionSection() {
               A Solução
             </span>
             <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
-              SWB: Proteção
-              <span className="text-[#0066B3]"> Inteligente</span>
+              SWB: uma barreira
+              <span className="text-[#0066B3]"> no caminho das fezes</span>
             </h2>
             <p className="text-xl text-gray-700 mb-8 leading-relaxed">
-              O Sistema de Proteção para Região Sacral representa uma abordagem inovadora 
-              e estratégica para um dos maiores desafios do cuidado ao paciente incontinente.
+              Dispositivo Protetor Descartável para Barreira Sacral Adulto, usado como acessório à fralda.
+              Uso único, sem balão e sem inserção retal.
             </p>
 
             <div className="space-y-4">

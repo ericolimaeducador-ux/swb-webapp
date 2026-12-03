@@ -23,8 +23,8 @@ const costs = [
   },
   {
     icon: TrendingDown,
-    title: "Internação Prolongada",
-    description: "Complicações associadas à umidade e à contaminação podem estender o tempo de internação, aumentando a exposição do paciente e o uso de recursos da instituição."
+    title: "Quanto custa uma troca",
+    description: "Uma espuma sacral custa de R$ 315 a R$ 499 nas atas de registro de preço da Prefeitura de São Paulo (nº 925/2025 e nº 221/2026-SMS.G). O tempo de enfermagem medido por curativo de lesão por pressão foi de 2,8 a 9,9 minutos (Lima AFC et al., Rev Bras Enferm 2016)."
   }
 ];
 
@@ -46,12 +46,12 @@ export default function EconomicImpactSection() {
             Impacto Econômico
           </span>
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
-            Gestão Inteligente de
-            <span className="text-[#00A878]"> Custos Hospitalares</span>
+            O custo de cada
+            <span className="text-[#00A878]"> troca fora de hora</span>
           </h2>
           <p className="text-xl text-gray-400 max-w-3xl mx-auto">
             Cada troca não planejada representa consumo de materiais, tempo assistencial e descarte.
-            O SWB ajuda instituições a organizar esse indicador operacional.
+            Registrar as trocas causadas por fezes é o primeiro passo para medir esse custo na sua instituição.
           </p>
         </motion.div>
 

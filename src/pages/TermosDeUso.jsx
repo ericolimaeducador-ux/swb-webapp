@@ -115,17 +115,10 @@ export default function TermosDeUso() {
             <section>
               <h2 className="text-xl font-bold text-[#0066B3] mb-3">4. Propriedade intelectual</h2>
               <p>
-                A marca "SWB Sacral Protection" é objeto de pedido de registro
-                depositado junto ao Instituto Nacional da Propriedade Industrial
-                (INPI), processo nº 943945607, atualmente em fase de análise. O
-                dispositivo SWB é também objeto de pedido de patente nacional
-                depositado junto ao INPI sob o nº 2006283125 (Patente Nacional nº
-                119578), atualmente em fase de exame técnico. Enquanto os pedidos
-                estiverem em análise, o uso não autorizado de marca, layout,
-                textos, imagens ou da tecnologia descrita no pedido de patente
-                permanece vedado, sob as normas de concorrência desleal e proteção
-                de propriedade intelectual aplicáveis, independentemente da
-                concessão final dos registros.
+                SWB® é marca registrada. O produto SWB é protegido por patente e
+                desenho industrial. É vedada a reprodução do produto, no todo ou em
+                parte, bem como de seu desenho, da marca, do layout, dos textos e das
+                imagens deste site, sem autorização expressa do titular.
               </p>
             </section>
 

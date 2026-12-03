@@ -59,10 +59,10 @@ export default function BaseCientifica() {
     <div className="min-h-screen bg-slate-50">
       <Helmet>
         <title>Base Científica e Evidências | SWB Brasil</title>
-        <meta name="description" content="Artigos, revisões e estudos sobre contaminação fecal de curativos sacrais, higiene de feridas e o racional científico por trás do Sistema de Proteção SWB." />
+        <meta name="description" content="Documentos técnicos sobre a contaminação fecal de curativos sacrais. Não há estudo clínico publicado sobre o SWB." />
         <meta property="og:type" content="website" />
         <meta property="og:title" content="Base Científica e Evidências | SWB Brasil" />
-        <meta property="og:description" content="Artigos, revisões e estudos sobre contaminação fecal de curativos sacrais, higiene de feridas e o racional científico por trás do Sistema de Proteção SWB." />
+        <meta property="og:description" content="Documentos técnicos sobre a contaminação fecal de curativos sacrais. Não há estudo clínico publicado sobre o SWB." />
         <meta property="og:image" content="https://swbbrasil.com.br/og-image.png" />
       </Helmet>
       <section className="pt-16 pb-12 bg-gradient-to-br from-[#0066B3] to-[#004080]">
@@ -78,7 +78,7 @@ export default function BaseCientifica() {
             Base Científica
           </h1>
           <p className="text-white/90 text-lg max-w-3xl">
-            Confira os artigos e documentos que fundamentam as evidências científicas do SWB.
+            Documentos técnicos do fabricante sobre a contaminação fecal de curativos sacrais. Não são publicações revisadas por pares, e não há estudo clínico publicado sobre o SWB.
           </p>
         </div>
       </section>

@@ -6,7 +6,7 @@ const problems = [
   {
     icon: AlertTriangle,
     title: "Contaminação Fecal Recorrente",
-    description: "Pacientes incontinentes expõem curativos a contato direto com fezes, comprometendo a integridade do tratamento.",
+    description: "Pacientes incontinentes expõem curativos a contato direto com fezes, que fica sujo e precisa ser trocado antes do previsto.",
     color: "from-red-500 to-red-600"
   },
   {
@@ -24,7 +24,7 @@ const problems = [
   {
     icon: DollarSign,
     title: "Custos Hospitalares Crescentes",
-    description: "Cada troca adicional representa custo com material, mão de obra e tempo de internação prolongado.",
+    description: "Cada troca adicional representa custo com material e tempo de enfermagem.",
     color: "from-rose-500 to-rose-600"
   },
   {
@@ -100,16 +100,20 @@ export default function ProblemSection() {
             </div>
             <div className="flex items-center gap-4 bg-white/10 rounded-2xl p-6 backdrop-blur-sm">
               <div className="text-center px-6">
-                <p className="text-4xl font-bold text-[#00A878]">40%</p>
-                <p className="text-gray-200 text-sm mt-1">dos pacientes<br/>são incontinentes</p>
+                <p className="text-4xl font-bold text-[#00A878]">21,2%</p>
+                <p className="text-gray-200 text-sm mt-1">dos internados com<br/>incontinência fecal ou dupla¹</p>
               </div>
               <div className="w-px h-16 bg-white/20" />
               <div className="text-center px-6">
-                <p className="text-4xl font-bold text-[#00A878]">3x</p>
-                <p className="text-gray-200 text-sm mt-1">mais trocas<br/>de curativos</p>
+                <p className="text-4xl font-bold text-[#00A878]">R$ 315–499</p>
+                <p className="text-gray-200 text-sm mt-1">preço de uma espuma<br/>sacral na rede municipal²</p>
               </div>
             </div>
           </div>
+          <p className="mt-6 text-xs leading-relaxed text-gray-400">
+            ¹ Koloms K et al. J Wound Ostomy Continence Nurs. 2022;49(5):405-15 — inquérito em 1.801 hospitais dos EUA (dados de 2018–2019; inquérito administrado por empresa do setor, conflito declarado pelos autores).
+            ² Prefeitura de São Paulo, SMS: Atas de Registro de Preço nº 925/2025-SMS.G (R$ 315,00) e nº 221/2026-SMS.G (R$ 499,00).
+          </p>
         </motion.div>
       </div>
     </section>

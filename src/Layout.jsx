@@ -13,7 +13,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 const navLinks = [
   { label: 'Início', page: 'Home' },
   { label: 'Base Científica', page: 'BaseCientifica' },
-  { label: 'Benefícios', page: 'Benefits' },
+  { label: 'Como funciona', page: 'Benefits' },
   { label: 'Produto', page: 'Marketplace' },
   { label: 'Contato', page: 'Contact' }
 ];
@@ -69,7 +69,7 @@ export default function Layout({ children, currentPageName }) {
               <div className="hidden min-[420px]:block">
                 <p className={`text-sm font-semibold uppercase tracking-[0.24em] ${textColor}`}>SWB Brasil</p>
                 <p className={`text-xs ${isScrolled || !isHome ? 'text-slate-500' : 'text-slate-600'}`}>
-                  Proteção sacral com foco assistencial
+                  Barreira sacral descartável
                 </p>
               </div>
             </Link>
@@ -177,10 +177,10 @@ export default function Layout({ children, currentPageName }) {
             <div>
               <div className="mb-4 inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-sm font-semibold text-white/85">
                 <Stethoscope className="h-4 w-4 text-[#00A878]" />
-                Atualização de cuidado, não só de produto
+                Dispositivo médico Classe I · ANVISA 80220130014
               </div>
               <h3 className="max-w-2xl text-3xl font-bold leading-tight text-white md:text-4xl">
-                Reduza retrabalho e preserve o cuidado com uma camada extra de proteção assistencial.
+                Uma barreira física no caminho das fezes, projetada para bloquear o fluxo até a região sacral.
               </h3>
             </div>
             <div className="flex flex-col gap-3 sm:flex-row lg:justify-end">
@@ -212,8 +212,8 @@ export default function Layout({ children, currentPageName }) {
                 />
               </div>
               <p className="text-gray-400 mb-6 leading-relaxed">
-                Sistema de Proteção para Região Sacral. Tecnologia de barreira 
-                para reduzir contato fecal com curativos sacrais em pacientes incontinentes.
+                Dispositivo Protetor Descartável para Barreira Sacral Adulto. Projetado para bloquear o fluxo
+                de fezes até a região sacral em adultos incontinentes, acamados e dependentes de fralda.
               </p>
               <div className="flex gap-3">
                 {socialLinks.map((social, index) => (
@@ -299,6 +299,11 @@ export default function Layout({ children, currentPageName }) {
                 <Link to={createPageUrl('PoliticaPrivacidade')} className="hover:text-white transition-colors">Política de Privacidade</Link>
                 <Link to={createPageUrl('TermosDeUso')} className="hover:text-white transition-colors">Termos de Uso</Link>
               </div>
+            </div>
+            <div className="mt-4 space-y-1 text-xs leading-relaxed text-gray-500">
+              <p>SWB® é marca registrada. Produto protegido por patente e desenho industrial.</p>
+              <p>É vedada a reprodução do produto, no todo ou em parte, bem como de seu desenho, textos e imagens deste site, sem autorização expressa do titular.</p>
+              <p>O SWB é uma barreira contra a contaminação por fezes. Não trata nem previne lesão por pressão, dermatite ou infecção. Produto para uso profissional; leia a instrução de uso antes de utilizar.</p>
             </div>
           </div>
         </div>
