@@ -3,7 +3,7 @@ import { Helmet } from 'react-helmet-async';
 import { motion } from 'framer-motion';
 import {
   Shield, Package, Ruler, FileText, CheckCircle,
-  MessageCircle, ArrowRight, Info, BookOpen } from
+  MessageCircle, ArrowRight, Info, BookOpen, AlertTriangle, RefreshCw } from
 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
@@ -25,7 +25,14 @@ const specifications = [
 { label: 'Espessura', value: '5mm de proteção' },
 { label: 'Cor', value: 'Cinza grafite' },
 { label: 'Embalagem', value: 'Individual, não estéril' },
-{ label: 'Validade', value: '12 meses (fechado)' }];
+{ label: 'Validade', value: '2 anos após a fabricação' }];
+
+const contraindications = [
+'Em fezes líquidas (Bristol 7) e/ou 3 episódios de fezes semilíquidas (Bristol 6) em 24 horas',
+'Sobre lesões',
+'Em pacientes com alergia comprovada ao poliuretano',
+'Em pacientes agitados, pelo risco de mau posicionamento do produto na fralda',
+'Se a embalagem estiver violada ou danificada'];
 
 
 const features = [
@@ -220,6 +227,38 @@ export default function Marketplace() {
                   </div>
                 </div>
 
+                {/* Indicação, contraindicações e advertências (conteúdo do QR Code da embalagem) */}
+                <div id="indicacao-contraindicacoes" className="bg-white rounded-2xl shadow-lg p-6 scroll-mt-24">
+                  <h3 className="text-xl font-bold text-gray-900 mb-3 flex items-center gap-2">
+                    <Shield className="w-5 h-5 text-[#0066B3]" />
+                    Indicação
+                  </h3>
+                  <p className="text-gray-700 leading-relaxed mb-6">
+                    Barreira física de espuma anatômica para a fenda interglútea de pacientes acamados
+                    com incontinência fecal. Protege a região sacral contra a contaminação por fezes.
+                  </p>
+
+                  <div className="rounded-xl border-2 border-[#20CCD4] bg-[#20CCD4]/10 p-5">
+                    <h3 className="text-lg font-bold text-[#282060] mb-3 flex items-center gap-2">
+                      <AlertTriangle className="w-5 h-5 text-[#F57C00]" />
+                      Contraindicações e advertências
+                    </h3>
+                    <p className="font-semibold text-[#282060] mb-2">Não usar:</p>
+                    <ul className="space-y-2 mb-4">
+                      {contraindications.map((item, index) =>
+                      <li key={index} className="flex items-start gap-2 text-[#282060]">
+                          <span className="w-1.5 h-1.5 rounded-full bg-[#282060] mt-2 flex-shrink-0" />
+                          <span className={index === 0 ? 'font-semibold' : ''}>{item}</span>
+                        </li>
+                      )}
+                    </ul>
+                    <div className="flex items-center gap-2 rounded-lg bg-[#282060] px-4 py-3 text-white font-semibold">
+                      <RefreshCw className="w-4 h-4 flex-shrink-0" />
+                      Trocar a cada evacuação. Produto de uso único: não reutilizar nem reprocessar.
+                    </div>
+                  </div>
+                </div>
+
                 {/* Price */}
                 <div className="bg-white rounded-2xl shadow-lg overflow-hidden">
                   <div className="grid sm:grid-cols-[0.95fr_1.05fr]">
@@ -284,6 +323,22 @@ export default function Marketplace() {
                     <div className="flex justify-between items-center py-3 border-b border-gray-100">
                       <span className="text-gray-700">Classificação</span>
                       <span className="font-medium text-gray-900">Dispositivo Médico Classe I</span>
+                    </div>
+                    <div className="flex justify-between items-start gap-4 py-3 border-b border-gray-100">
+                      <span className="text-gray-700">Fabricante</span>
+                      <span className="font-medium text-gray-900 text-right">
+                        Intertech Indústria de Produtos Médicos Hospitalares Ltda EPP<br />
+                        CNPJ 01.315.236/0001-80<br />
+                        Rua Camacam, 233 – Vila Anastácio, São Paulo/SP · CEP 05095-000
+                      </span>
+                    </div>
+                    <div className="flex justify-between items-center gap-4 py-3 border-b border-gray-100">
+                      <span className="text-gray-700">Responsável técnica</span>
+                      <span className="font-medium text-gray-900 text-right">Kelly Cristina Verdelho · CRBM 12.194/SP</span>
+                    </div>
+                    <div className="flex justify-between items-center gap-4 py-3 border-b border-gray-100">
+                      <span className="text-gray-700">Armazenamento</span>
+                      <span className="font-medium text-gray-900 text-right">Local seco e arejado, ao abrigo da luz solar</span>
                     </div>
                     <div className="flex justify-between items-center py-3">
                       <span className="text-gray-700">Fabricação</span>
