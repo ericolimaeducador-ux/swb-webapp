@@ -98,21 +98,25 @@ export default function ProblemSection() {
                 É uma questão de gestão estratégica de recursos hospitalares.
               </p>
             </div>
-            <div className="flex items-center gap-4 bg-white/10 rounded-2xl p-6 backdrop-blur-sm">
+            <div className="flex flex-wrap justify-center items-center gap-4 bg-white/10 rounded-2xl p-6 backdrop-blur-sm">
               <div className="text-center px-6">
-                <p className="text-4xl font-bold text-[#00A878]">21,2%</p>
-                <p className="text-gray-200 text-sm mt-1">dos internados com<br/>incontinência fecal ou dupla¹</p>
+                <p className="text-4xl font-bold text-[#00A878]">450</p>
+                <p className="text-gray-200 text-sm mt-1">lesões por pressão adquiridas<br/>registradas no SUS-SP em 2025¹</p>
+              </div>
+              <div className="w-px h-16 bg-white/20" />
+              <div className="text-center px-6">
+                <p className="text-4xl font-bold text-[#00A878]">1,1–2,5 mil</p>
+                <p className="text-gray-200 text-sm mt-1">sacrais com incontinência<br/>fecal por ano (estimativa)²</p>
               </div>
               <div className="w-px h-16 bg-white/20" />
               <div className="text-center px-6">
                 <p className="text-4xl font-bold text-[#00A878]">R$ 315–499</p>
-                <p className="text-gray-200 text-sm mt-1">preço de uma espuma<br/>sacral na rede municipal²</p>
+                <p className="text-gray-200 text-sm mt-1">preço de uma espuma<br/>sacral na rede municipal³</p>
               </div>
             </div>
           </div>
           <p className="mt-6 text-xs leading-relaxed text-gray-400">
-            ¹ Koloms K et al. J Wound Ostomy Continence Nurs. 2022;49(5):405-15 — inquérito em 1.801 hospitais dos EUA (dados de 2018–2019; inquérito administrado por empresa do setor, conflito declarado pelos autores).
-            ² Prefeitura de São Paulo, SMS: Atas de Registro de Preço nº 925/2025-SMS.G (R$ 315,00) e nº 221/2026-SMS.G (R$ 499,00).
+            ¹ SIH/SUS-DATASUS, estado de São Paulo, 2025 (CID-10 L89 registrado como adquirido na internação). ² Estimativa, não contagem: dias de internação do SIH × incidência de meta-análise (Li et al., 2020) × proporção sacral × proporção com incontinência fecal ou dupla (Koloms et al., 2022). Método e limites na nota técnica da Base Científica. ³ Prefeitura de São Paulo, SMS: Atas de Registro de Preço nº 925/2025-SMS.G (R$ 315,00) e nº 221/2026-SMS.G (R$ 499,00).
           </p>
         </motion.div>
       </div>

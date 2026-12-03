@@ -96,6 +96,7 @@ export default function ScienceSection() {
               <div className="space-y-4">
                 {[
                   "Stankiewicz M et al. Wound Pract Res. 2019;27(1):21-6 — curativo sacral interrompido por sujidade ou fezes líquidas em 17,5% dos pacientes (UTI)",
+                  "SIH/SUS-DATASUS, São Paulo, 2025 — lesões por pressão registradas nas internações do SUS",
                   "Koloms K et al. J Wound Ostomy Continence Nurs. 2022;49(5):405-15 — incontinência em pacientes internados (EUA)",
                   "Li Z et al. Int J Nurs Stud. 2020;105:103546 — incidência e localização das lesões por pressão (meta-análise)",
                   "Lima AFC et al. Rev Bras Enferm. 2016;69(2) — custo direto e tempo de enfermagem por curativo"
