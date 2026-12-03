@@ -4,32 +4,32 @@ import { Clock, Heart, ClipboardCheck, Users } from 'lucide-react';
 
 const impacts = [
   {
-    icon: Clock,
-    title: "Reduz Retrabalho",
-    description: "Menos trocas emergenciais significa mais tempo para cuidado planejado e humanizado.",
-    stat: "-60%",
-    statLabel: "retrabalho"
+    icon: ClipboardCheck,
+    title: "Para quem é indicado",
+    description: "Adultos incontinentes, acamados e dependentes de fralda, com fezes dos tipos 1 a 6 da Escala de Bristol.",
+    stat: "Bristol 1–6",
+    statLabel: "indicação do fabricante"
   },
   {
     icon: Heart,
-    title: "Otimiza Tempo Assistencial",
-    description: "Horas liberadas podem ser direcionadas para atividades de maior valor clínico.",
-    stat: "+2h",
-    statLabel: "por turno"
+    title: "Onde não usar",
+    description: "Fezes líquidas (Bristol 7) ou diarreia (3 ou mais evacuações amolecidas em 24 h), alergia a poliuretano e lesões sacrais extensas que cheguem à região anal.",
+    stat: "Bristol 7",
+    statLabel: "não indicado"
   },
   {
-    icon: ClipboardCheck,
-    title: "Organiza o Cuidado",
-    description: "Protocolos mais previsíveis e menos interrupções não planejadas na rotina.",
-    stat: "95%",
-    statLabel: "adesão"
+    icon: Clock,
+    title: "Quando trocar",
+    description: "Junto com a fralda, no máximo a cada 6 horas, e sempre que houver evacuação ou diurese. Uso único.",
+    stat: "≤ 6 h",
+    statLabel: "intervalo máximo"
   },
   {
     icon: Users,
-    title: "Apoia a Linha de Frente",
-    description: "Uma ferramenta que trabalha junto com a equipe, não contra ela.",
-    stat: "98%",
-    statLabel: "aprovação"
+    title: "Padronização",
+    description: "Protocolo de uso e treinamento da equipe disponíveis sob solicitação, para que todos apliquem da mesma forma.",
+    stat: "POP",
+    statLabel: "sob solicitação"
   }
 ];
 
@@ -47,15 +47,14 @@ export default function NursingImpactSection() {
           className="text-center mb-16"
         >
           <span className="inline-block bg-[#00A878]/10 text-[#00A878] px-4 py-2 rounded-full text-sm font-semibold mb-4">
-            Impacto na Enfermagem
+            Uso na rotina de enfermagem
           </span>
           <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
-            Mais Tempo para o que
-            <span className="text-[#00A878]"> Realmente Importa</span>
+            Indicação, limites
+            <span className="text-[#00A878]"> e troca</span>
           </h2>
           <p className="text-xl text-gray-700 max-w-3xl mx-auto">
-            A enfermagem merece ferramentas que facilitem seu trabalho, não que o compliquem. 
-            O SWB foi pensado para quem está na linha de frente do cuidado.
+            O que a equipe precisa saber antes de usar, conforme a instrução de uso e as orientações do fabricante.
           </p>
         </motion.div>
 
@@ -84,20 +83,9 @@ export default function NursingImpactSection() {
           ))}
         </div>
 
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6, delay: 0.4 }}
-          className="mt-16 bg-gradient-to-r from-[#00A878] to-[#008f66] rounded-3xl p-8 md:p-12 text-center"
-        >
-          <h3 className="text-2xl md:text-3xl font-bold text-white mb-4">
-            "O SWB mudou nossa rotina. Agora temos mais controle e menos surpresas."
-          </h3>
-          <p className="text-white/80 text-lg">
-            — Coordenadora de Enfermagem, Hospital de Referência
-          </p>
-        </motion.div>
+        <p className="mt-10 text-center text-sm text-gray-600">
+          O SWB é uma barreira contra a contaminação por fezes. Não trata nem previne lesão por pressão, dermatite ou infecção.
+        </p>
       </div>
     </section>
   );

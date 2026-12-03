@@ -28,28 +28,27 @@ export default function HeroSection() {
             <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-4 py-2 backdrop-blur-sm">
               <Sparkles className="h-4 w-4 text-[#7EF0C8]" />
               <Shield className="w-4 h-4 text-[#00A878]" />
-              <span className="text-sm font-medium text-white/90">Tecnologia em Proteção Sacral</span>
+              <span className="text-sm font-medium text-white/90">Dispositivo médico Classe I · ANVISA 80220130014</span>
             </div>
 
             <h1 className="mb-6 max-w-3xl text-5xl leading-[0.95] text-white md:text-6xl lg:text-7xl">
-              Menos contaminação.
-              <span className="block text-[#9AF2D6]">Mais controle assistencial.</span>
+              Uma barreira física
+              <span className="block text-[#9AF2D6]">no caminho das fezes.</span>
             </h1>
 
             <p className="mb-8 max-w-2xl text-xl leading-relaxed text-white/95 md:text-2xl">
-              Barreira física inteligente contra contaminação fecal.
-              <span className="font-semibold text-white"> Menos retrabalho. Mais eficiência assistencial.
-              Gestão inteligente de custos hospitalares.</span>
+              Dispositivo descartável de espuma, projetado para bloquear o fluxo de fezes até a região sacral.
+              <span className="font-semibold text-white"> Para adultos incontinentes, acamados e dependentes de fralda.</span>
             </p>
 
             <div className="mb-10 grid max-w-2xl gap-3 sm:grid-cols-3">
               <div className="rounded-2xl border border-white/15 bg-white/10 p-4 backdrop-blur-sm">
                 <p className="mb-1 text-sm font-semibold uppercase tracking-[0.18em] text-white/80">Foco</p>
-                <p className="text-base font-semibold text-white">Proteção da região sacral</p>
+                <p className="text-base font-semibold text-white">Contaminação do curativo sacral por fezes</p>
               </div>
               <div className="rounded-2xl border border-white/15 bg-white/10 p-4 backdrop-blur-sm">
-                <p className="mb-1 text-sm font-semibold uppercase tracking-[0.18em] text-white/80">Impacto</p>
-                <p className="text-base font-semibold text-white">Organização do retrabalho assistencial</p>
+                <p className="mb-1 text-sm font-semibold uppercase tracking-[0.18em] text-white/80">Uso</p>
+                <p className="text-base font-semibold text-white">Acessório à fralda, uso único</p>
               </div>
               <div className="rounded-2xl border border-white/15 bg-white/10 p-4 backdrop-blur-sm">
                 <p className="mb-1 text-sm font-semibold uppercase tracking-[0.18em] text-white/80">Aplicação</p>
@@ -95,11 +94,11 @@ export default function HeroSection() {
             <div className="mt-12 flex flex-wrap items-center gap-6 text-white/85">
               <div className="flex items-center gap-3 rounded-full border border-white/15 bg-[#04182c]/90 px-4 py-3">
                 <BadgeCheck className="h-5 w-5 text-[#7EF0C8]" />
-                <span className="text-sm font-medium">Design orientado à rotina assistencial</span>
+                <span className="text-sm font-medium">Sem adesivo, sem balão, sem inserção retal</span>
               </div>
               <div className="flex items-center gap-3 rounded-full border border-white/15 bg-[#04182c]/90 px-4 py-3">
                 <Activity className="h-5 w-5 text-[#7EF0C8]" />
-                <span className="text-sm font-medium">Pensado para eficiência assistencial e operacional</span>
+                <span className="text-sm font-medium">Indicado para fezes dos tipos 1 a 6 da Escala de Bristol</span>
               </div>
             </div>
 
@@ -124,10 +123,10 @@ export default function HeroSection() {
                 />
               </div>
               <div className="mt-4 rounded-[28px] border border-white/15 bg-[#041b31]/75 p-5 backdrop-blur-md">
-                <p className="mb-2 text-xs font-semibold uppercase tracking-[0.24em] text-[#9AF2D6]">Proposta de valor</p>
-                <p className="text-2xl font-bold text-white">Uma camada simples que reduz um problema caro.</p>
+                <p className="mb-2 text-xs font-semibold uppercase tracking-[0.24em] text-[#9AF2D6]">O que é</p>
+                <p className="text-2xl font-bold text-white">Barreira contra a contaminação por fezes.</p>
                 <p className="mt-2 text-sm leading-relaxed text-white/90">
-                  Produto pensado para integrar higiene, operação e gestão com leitura rápida de benefício assistencial.
+                  O SWB não trata nem previne lesão por pressão, dermatite ou infecção. Não indicado para fezes líquidas (Bristol 7) ou diarreia.
                 </p>
               </div>
             </div>

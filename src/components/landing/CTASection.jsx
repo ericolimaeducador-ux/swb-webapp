@@ -29,13 +29,12 @@ export default function CTASection() {
           </div>
 
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight">
-            Proteção Assistencial
-            <span className="block text-[#00A878]">Para a Rotina Sacral</span>
+            Avalie o SWB
+            <span className="block text-[#00A878]">na sua instituição</span>
           </h2>
 
           <p className="text-xl text-white/80 mb-12 leading-relaxed max-w-2xl mx-auto">
-            Transforme a forma como sua instituição gerencia o cuidado ao paciente incontinente. 
-            O SWB é o primeiro passo para uma assistência mais eficiente e econômica.
+            Solicite uma avaliação técnica, amostras e o protocolo de uso para a sua equipe.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12">

@@ -18,8 +18,8 @@ const topics = [
   },
   {
     icon: BookOpen,
-    title: "Microclima Cutâneo",
-    description: "Influência da umidade e temperatura na saúde da pele."
+    title: "Custo da Troca",
+    description: "Preço público de curativos sacrais e tempo de enfermagem por troca."
   },
   {
     icon: GraduationCap,
@@ -45,12 +45,12 @@ export default function ScienceSection() {
               Fundamentação Científica
             </span>
             <h2 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
-              Base Científica
-              <span className="text-[#0066B3]"> Sólida</span>
+              O que a literatura
+              <span className="text-[#0066B3]"> diz sobre o problema</span>
             </h2>
             <p className="text-xl text-gray-700 mb-8 leading-relaxed">
-              O SWB é fundamentado em evidências científicas consolidadas sobre a consequência
-              do rastreio fecal pela fenda interglútea e manejo de pacientes incontinentes.
+              Reunimos estudos sobre a contaminação de curativos sacrais por fezes, a incontinência em pacientes internados
+              e o custo das trocas. Não há estudo clínico publicado sobre o SWB.
             </p>
 
             <div className="grid sm:grid-cols-2 gap-4 mb-8">
@@ -95,10 +95,11 @@ export default function ScienceSection() {
             <div className="bg-gradient-to-br from-gray-50 to-gray-100 rounded-3xl p-8 border border-gray-200">
               <div className="space-y-4">
                 {[
-                  "Wound dressing performance literature",
-                  "Incontinence care and hygiene literature",
-                  "Fecal contamination and dressing failure studies",
-                  "Health economics and nursing workload references"
+                  "Stankiewicz M et al. Wound Pract Res. 2019;27(1):21-6 — curativo sacral interrompido por sujidade ou fezes líquidas em 17,5% dos pacientes (UTI)",
+                  "SIH/SUS-DATASUS, São Paulo, 2025 — lesões por pressão registradas nas internações do SUS",
+                  "Koloms K et al. J Wound Ostomy Continence Nurs. 2022;49(5):405-15 — incontinência em pacientes internados (EUA)",
+                  "Li Z et al. Int J Nurs Stud. 2020;105:103546 — incidência e localização das lesões por pressão (meta-análise)",
+                  "Lima AFC et al. Rev Bras Enferm. 2016;69(2) — custo direto e tempo de enfermagem por curativo"
                 ].map((ref, index) => (
                   <div 
                     key={index}
@@ -113,9 +114,9 @@ export default function ScienceSection() {
               </div>
 
               <div className="mt-8 p-6 bg-gradient-to-br from-[#0066B3] to-[#004080] rounded-2xl text-center">
-                <p className="text-white/90 text-sm mb-2">Referências Bibliográficas</p>
-                <p className="text-4xl font-bold text-white">+50</p>
-                <p className="text-white/70 text-sm mt-1">artigos científicos revisados</p>
+                <p className="text-white/90 text-sm mb-2">Sobre o SWB</p>
+                <p className="text-2xl font-bold text-white">Sem estudo clínico publicado</p>
+                <p className="text-white/70 text-sm mt-1">Ensaios de laboratório do material: citotoxicidade (ISO 10993-5) e microbiológico.</p>
               </div>
             </div>
           </motion.div>

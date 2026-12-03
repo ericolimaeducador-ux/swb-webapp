@@ -6,7 +6,7 @@ const problems = [
   {
     icon: AlertTriangle,
     title: "Contaminação Fecal Recorrente",
-    description: "Pacientes incontinentes expõem curativos a contato direto com fezes, comprometendo a integridade do tratamento.",
+    description: "Pacientes incontinentes expõem curativos a contato direto com fezes, que fica sujo e precisa ser trocado antes do previsto.",
     color: "from-red-500 to-red-600"
   },
   {
@@ -24,7 +24,7 @@ const problems = [
   {
     icon: DollarSign,
     title: "Custos Hospitalares Crescentes",
-    description: "Cada troca adicional representa custo com material, mão de obra e tempo de internação prolongado.",
+    description: "Cada troca adicional representa custo com material e tempo de enfermagem.",
     color: "from-rose-500 to-rose-600"
   },
   {
@@ -98,18 +98,26 @@ export default function ProblemSection() {
                 É uma questão de gestão estratégica de recursos hospitalares.
               </p>
             </div>
-            <div className="flex items-center gap-4 bg-white/10 rounded-2xl p-6 backdrop-blur-sm">
+            <div className="flex flex-wrap justify-center items-center gap-4 bg-white/10 rounded-2xl p-6 backdrop-blur-sm">
               <div className="text-center px-6">
-                <p className="text-4xl font-bold text-[#00A878]">40%</p>
-                <p className="text-gray-200 text-sm mt-1">dos pacientes<br/>são incontinentes</p>
+                <p className="text-4xl font-bold text-[#00A878]">450</p>
+                <p className="text-gray-200 text-sm mt-1">lesões por pressão adquiridas<br/>registradas no SUS-SP em 2025¹</p>
               </div>
               <div className="w-px h-16 bg-white/20" />
               <div className="text-center px-6">
-                <p className="text-4xl font-bold text-[#00A878]">3x</p>
-                <p className="text-gray-200 text-sm mt-1">mais trocas<br/>de curativos</p>
+                <p className="text-4xl font-bold text-[#00A878]">1,1–2,5 mil</p>
+                <p className="text-gray-200 text-sm mt-1">sacrais com incontinência<br/>fecal por ano (estimativa)²</p>
+              </div>
+              <div className="w-px h-16 bg-white/20" />
+              <div className="text-center px-6">
+                <p className="text-4xl font-bold text-[#00A878]">R$ 315–499</p>
+                <p className="text-gray-200 text-sm mt-1">preço de uma espuma<br/>sacral na rede municipal³</p>
               </div>
             </div>
           </div>
+          <p className="mt-6 text-xs leading-relaxed text-gray-400">
+            ¹ SIH/SUS-DATASUS, estado de São Paulo, 2025 (CID-10 L89 registrado como adquirido na internação). ² Estimativa, não contagem: dias de internação do SIH × incidência de meta-análise (Li et al., 2020) × proporção sacral × proporção com incontinência fecal ou dupla (Koloms et al., 2022). ³ Prefeitura de São Paulo, SMS: Atas de Registro de Preço nº 925/2025-SMS.G (R$ 315,00) e nº 221/2026-SMS.G (R$ 499,00).
+          </p>
         </motion.div>
       </div>
     </section>

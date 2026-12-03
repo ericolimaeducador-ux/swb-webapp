@@ -14,69 +14,69 @@ import {
 const clinicalBenefits = [
   {
     icon: Shield,
-    title: "Proteção da Região Sacral",
-    description: "Barreira física que minimiza o contato direto de fezes com a pele e curativos existentes."
+    title: "Função",
+    description: "Barreira física projetada para bloquear o fluxo de fezes até a região sacral, onde costuma estar o curativo."
   },
   {
     icon: Droplets,
-    title: "Redução de Contaminação",
-    description: "Reduz a exposição da área sacral a agentes contaminantes."
+    title: "Indicação",
+    description: "Adultos incontinentes, acamados e dependentes de fralda, com fezes dos tipos 1 a 6 da Escala de Bristol."
   },
   {
     icon: Heart,
-    title: "Apoio ao Manejo Sacral",
-    description: "Contribui para rotinas de higiene e proteção de curativos no ambiente hospitalar."
+    title: "Limite",
+    description: "Não indicado para fezes líquidas (Bristol 7) ou diarreia (3 ou mais evacuações amolecidas em 24 h): não há comprovação de desempenho."
   },
   {
     icon: Thermometer,
-    title: "Preservação do Microambiente",
-    description: "Ajuda a manter condições favoráveis de temperatura e umidade na região."
+    title: "O que o SWB não faz",
+    description: "Não trata nem previne lesão por pressão, dermatite ou infecção. Não substitui o curativo nem os cuidados com a pele."
   }
 ];
 
 const operationalBenefits = [
   {
     icon: RefreshCcw,
-    title: "Menos Retrabalho",
-    description: "Redução de procedimentos não planejados e trocas emergenciais de curativos."
+    title: "Acessório à Fralda",
+    description: "Colocado na troca de fralda e mantido pela fralda fechada por cima. Sem adesivo, sem balão, sem inserção retal."
   },
   {
     icon: Clock,
-    title: "Menos Trocas Desnecessárias",
-    description: "Curativos podem permanecer por tempo adequado sem contaminação precoce."
+    title: "Troca",
+    description: "Junto com a fralda, no máximo a cada 6 horas, e sempre que houver evacuação ou diurese. Uso único."
   },
   {
     icon: ClipboardCheck,
-    title: "Organização Assistencial",
-    description: "Rotinas mais previsíveis e planejáveis para a equipe de enfermagem."
+    title: "Protocolo de Uso",
+    description: "Protocolo e treinamento da equipe disponíveis sob solicitação, para padronizar seleção de pacientes, encaixe e troca."
   },
   {
     icon: Users,
-    title: "Otimização de Equipe",
-    description: "Liberação de tempo para atividades de maior valor clínico e humanizado."
+    title: "Contraindicações",
+    description: "Alergia a poliuretano e lesões sacrais extensas que cheguem à região anal."
   }
 ];
 
 const economicBenefits = [
   {
     icon: PiggyBank,
-    title: "Redução de Custos com Curativos",
-    description: "Potencial economia significativa em materiais de curativos e coberturas especiais."
+    title: "Preço de uma Espuma Sacral",
+    description: "R$ 315,00 a R$ 499,00 por unidade nas atas de registro de preço da Prefeitura de São Paulo (nº 925/2025 e nº 221/2026-SMS.G)."
   },
   {
     icon: Calculator,
-    title: "Otimização de Horas",
-    description: "Menor consumo de horas de enfermagem em procedimentos de retrabalho."
+    title: "Tempo por Curativo",
+    description: "2,8 a 9,9 minutos de enfermagem por curativo de lesão por pressão, conforme o estágio (Lima AFC et al., Rev Bras Enferm 2016)."
   },
   {
     icon: BarChart3,
-    title: "Modelagem de Custos",
-    description: "Permite estimar cenários de consumo, retrabalho e custo por troca adicional."
+    title: "Meça na sua Unidade",
+    description: "Registre quantas trocas de curativo sacral foram causadas por fezes: é o dado que mostra o custo do problema na sua instituição."
   },
   {
     icon: TrendingDown,
-    title: "Gestão Operacional",
-    description: "Ajuda a mapear eventos de contaminação que impactam a rotina assistencial."
+    title: "Sem Promessa de Economia",
+    description: "Não há estudo que meça trocas evitadas com o SWB. Qualquer estimativa de economia é cenário, não resultado."
   }
 ];
 
@@ -135,11 +135,11 @@ export default function Benefits() {
   return (
     <div className="min-h-screen bg-white">
       <Helmet>
-        <title>Benefícios Clínicos e Operacionais | SWB Brasil</title>
-        <meta name="description" content="Proteção da região sacral, menos contaminação de curativos, redução de trocas e retrabalho de enfermagem e impacto econômico para a instituição." />
+        <title>Como funciona, indicação e limites | SWB Brasil</title>
+        <meta name="description" content="Função, indicação, limites e troca do SWB, e dados públicos sobre o custo do curativo sacral." />
         <meta property="og:type" content="website" />
-        <meta property="og:title" content="Benefícios Clínicos e Operacionais | SWB Brasil" />
-        <meta property="og:description" content="Proteção da região sacral, menos contaminação de curativos, redução de trocas e retrabalho de enfermagem e impacto econômico para a instituição." />
+        <meta property="og:title" content="Como funciona, indicação e limites | SWB Brasil" />
+        <meta property="og:description" content="Função, indicação, limites e troca do SWB, e dados públicos sobre o custo do curativo sacral." />
         <meta property="og:image" content="https://swbbrasil.com.br/og-image.png" />
       </Helmet>
       {/* Hero */}
@@ -157,15 +157,14 @@ export default function Benefits() {
             className="text-center max-w-4xl mx-auto"
           >
             <span className="inline-block bg-white/10 text-white px-4 py-2 rounded-full text-sm font-semibold mb-6 backdrop-blur-sm">
-              Benefícios Clínicos, Operacionais e Econômicos
+              Função, indicação e limites
             </span>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
-              Impacto Real em
-              <span className="text-[#00A878]"> Três Dimensões</span>
+              Como o SWB
+              <span className="text-[#00A878]"> funciona e onde não usar</span>
             </h1>
             <p className="text-xl text-white/80 leading-relaxed">
-              O SWB oferece benefícios clínicos, operacionais e econômicos que transformam 
-              a gestão do cuidado ao paciente incontinente.
+              O que a instrução de uso e o fabricante orientam, e o que se sabe sobre o custo do problema.
             </p>
           </motion.div>
         </div>
@@ -179,8 +178,8 @@ export default function Benefits() {
 
       {/* Clinical Benefits */}
       <BenefitSection
-        title="Benefícios Clínicos"
-        subtitle="Proteção de curativos sacrais contra contato fecal"
+        title="Função e indicação"
+        subtitle="Conforme a instrução de uso e a orientação do fabricante"
         benefits={clinicalBenefits}
         color="blue"
         bgColor="bg-white"
@@ -188,8 +187,8 @@ export default function Benefits() {
 
       {/* Operational Benefits */}
       <BenefitSection
-        title="Benefícios Operacionais"
-        subtitle="Eficiência para a equipe de enfermagem"
+        title="Uso na rotina"
+        subtitle="Como aplicar e quando trocar"
         benefits={operationalBenefits}
         color="green"
         bgColor="bg-gray-50"
@@ -197,8 +196,8 @@ export default function Benefits() {
 
       {/* Economic Benefits */}
       <BenefitSection
-        title="Benefícios Econômicos"
-        subtitle="Gestão inteligente de recursos"
+        title="O custo do problema"
+        subtitle="Dados públicos, sem promessa de economia"
         benefits={economicBenefits}
         color="purple"
         bgColor="bg-white"
@@ -209,8 +208,8 @@ export default function Benefits() {
         <div className="container mx-auto px-6 lg:px-12">
           <div className="grid md:grid-cols-4 gap-8 text-center">
             {[
-              { value: '30', label: 'unidades por caixa' },
-              { value: '6-8h', label: 'intervalo de troca orientativo' },
+              { value: '20', label: 'unidades por caixa' },
+              { value: '≤ 6 h', label: 'troca, ou a cada evacuação ou diurese' },
               { value: '1', label: 'uso único' },
               { value: 'Classe I', label: 'dispositivo médico' }
             ].map((stat, index) => (
@@ -238,10 +237,10 @@ export default function Benefits() {
             viewport={{ once: true }}
           >
             <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
-              Pronto para Transformar seu Cuidado?
+              Quer avaliar o SWB?
             </h2>
             <p className="text-xl text-white/80 mb-8 max-w-2xl mx-auto">
-              Descubra como o SWB pode beneficiar sua instituição com uma avaliação personalizada.
+              Solicite amostras, protocolo de uso e treinamento para a sua equipe.
             </p>
             <Link to={createPageUrl('Marketplace')}>
               <Button 

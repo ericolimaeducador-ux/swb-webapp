@@ -19,7 +19,7 @@ const audiences = [
     icon: Stethoscope,
     title: "Clínicas",
     description: "Clínicas especializadas em tratamento de feridas e reabilitação.",
-    features: ["Atendimento especializado", "Acompanhamento próximo", "Resultados mensuráveis"]
+    features: ["Atendimento especializado", "Acompanhamento próximo", "Protocolo de uso"]
   },
   {
     icon: Heart,
@@ -30,8 +30,8 @@ const audiences = [
   {
     icon: Users,
     title: "Cuidadores",
-    description: "Profissionais e familiares que prestam cuidado direto ao paciente.",
-    features: ["Treinamento simples", "Aplicação fácil", "Resultado visível"]
+    description: "Cuidadores orientados e supervisionados pela equipe de enfermagem.",
+    features: ["Treinamento simples", "Aplicação fácil", "Supervisão da enfermagem"]
   }
 ];
 
@@ -55,7 +55,7 @@ export default function AudienceSection() {
           </h2>
           <p className="text-xl text-gray-700 max-w-3xl mx-auto">
             Desenvolvido para atender as necessidades de diferentes ambientes de cuidado, 
-            sempre com foco na proteção do paciente e eficiência da equipe.
+            sempre com o paciente adulto, incontinente, acamado e dependente de fralda.
           </p>
         </motion.div>
 
